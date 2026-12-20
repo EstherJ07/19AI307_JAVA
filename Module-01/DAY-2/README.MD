@@ -20,8 +20,8 @@ b)	If the condition is false, print "false" using the 'print' method of 'System.
  ```
 /*
 Program to implement a variable and operators using Java
-Developed by: Arjun K
-RegisterNumber: 212224040028
+Developed by: Esther Jeba J
+RegisterNumber: 212224000076
 */
 ```
 
